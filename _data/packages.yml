@@ -170,8 +170,14 @@ guest_post:
     - Published on the DataTalks.Club blog
     - Promotion through our newsletter and social channels
     - Evergreen article page with sponsor link
+    - Labelled as sponsored
+    - Dofollow links
+    - Published within one to two weeks after we approve the draft
+    - Included in our newsletter and sent to the whole list
   metrics:
     - { value: "60K-100K", label: monthly website visits }
+    - { value: "50-160", label: "page views in the first 7 days" }
+    - { value: "150-700", label: "page views in the first 30 days, from GA4 for the three Arize sponsored articles" }
   example_url: https://datatalks.club/blog/open-source-free-ai-agent-evaluation-tools.html
   example_label: Read an example guest post
 
