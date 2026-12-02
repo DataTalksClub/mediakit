@@ -48,7 +48,7 @@ workshop:
     - "Recording reuse: the session stays on YouTube and you can repurpose it freely"
     - Optional dry run rehearsal before going live
   metrics:
-    subscribers: "85.3K"
+    subscribers: "86,000+"
     avg_views: "2,000-7,000"
     live: "100"
   example:
@@ -256,13 +256,13 @@ social:
     - Custom ideas welcome
   platforms:
     - name: LinkedIn
-      followers: "70K+"
+      followers: "71,000+"
       impressions: "10K-45K"
       image: alexey-linkedin.png
       profile_url: "https://www.linkedin.com/in/agrigorev/"
       post_url: "https://www.linkedin.com/posts/agrigorev_testing-is-hard-end-to-end-testing-with-activity-7422925840914726912-dIXr/"
     - name: X
-      followers: "30K"
+      followers: "29,000+"
       impressions: "2K-10K"
       image: alexey-twitter.png
       profile_url: "https://x.com/Al_Grigor"
