@@ -179,7 +179,6 @@ guest_post:
     - { value: "58", label: "Domain Rating (Ahrefs)" }
     - { value: "1.4K", label: "referring domains (Ahrefs)" }
     - { value: "9.6K", label: "backlinks (Ahrefs)" }
-    - { value: "50-160", label: "page views in the first 7 days" }
     - { value: "150-700", label: "page views in the first 30 days (GA4, sponsored articles)" }
   example_url: https://datatalks.club/blog/open-source-free-ai-agent-evaluation-tools.html
   example_label: Read an example guest post
