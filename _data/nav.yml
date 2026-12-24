@@ -8,6 +8,7 @@
     - { label: Courses, href: "#courses" }
     - { label: Podcast, href: "#podcast" }
     - { label: Guest Post, href: "#guest-post" }
+    - { label: Link Insertions, href: "#link-insertions" }
     - { label: In-Person Events, href: "#in-person-events" }
     - { label: Speaking, href: "#speaking" }
     - { label: Social Media, href: "#social" }
