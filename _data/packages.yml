@@ -34,6 +34,20 @@ newsletter:
     example_url: https://us19.campaign-archive.com/?u=0d7822ab98152f5afc118c176&id=314cda7d4b
     example_label: Open the live newsletter
 
+newsletter_classified:
+  title: Classified Ad
+  price: "€600"
+  extra_price: "Self-serve: submit your text and pay online, no sales call"
+  description: "A short text ad in the classifieds block at the end of our weekly newsletter. Four classifieds run in each issue, alongside the main sponsor slots but at a fraction of the price: a simple way for smaller tools, courses, events, and job posts to reach 130K+ data professionals."
+  features:
+    - "Up to ~200 characters of plain text plus one link, no image or headline"
+    - Runs in the Classifieds block at the end of the issue
+    - Four classified slots per issue
+    - "Booked self-serve: submit your text and pay online, no negotiation"
+    - Runs in the issue you pick, subject to availability
+    - Includes the click count for your ad
+    - Classifieds never replace or move the main sponsor slots
+
 workshop:
   title: Stand-Alone Workshop
   price: "€5,000"

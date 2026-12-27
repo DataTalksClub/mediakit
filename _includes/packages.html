@@ -29,6 +29,27 @@
       </div>
     </div>
 
+    <!-- Newsletter Classifieds -->
+    <div class="mb-16 scroll-mt-24" id="newsletter-classifieds">
+      {% include section-header.html icon="list" title="Newsletter Classifieds" subtitle="Short text ads in the weekly newsletter, booked self-serve" %}
+      {% assign cl = p.newsletter_classified %}
+      <div class="premium-card p-6">
+        <div class="flex items-start justify-between gap-3 mb-4">
+          <h4 class="font-semibold text-foreground text-lg">{{ cl.title }}</h4>
+          <div class="text-right flex-shrink-0">
+            <div class="price-badge">{{ cl.price }}</div>
+            <div class="text-xs text-muted-foreground mt-2">{{ cl.extra_price }}</div>
+          </div>
+        </div>
+        <p class="text-sm text-muted-foreground leading-relaxed mb-5">{{ cl.description }}</p>
+        <div class="space-y-1">
+          {% for feature in cl.features %}
+          <div class="feature-item">{{ feature }}</div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
     <!-- Workshop -->
     <div class="mb-16 scroll-mt-24" id="workshop">
       {% capture workshop_subtitle %}Live hands-on sessions for our {{ p.workshop.metrics.subscribers }} YouTube subscribers{% endcapture %}
