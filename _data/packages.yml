@@ -38,7 +38,7 @@ newsletter_classified:
   title: Classified Ad
   price: "€600"
   extra_price: "Self-serve: submit your text and pay online, no sales call"
-  description: "A short text ad in the classifieds block at the end of our weekly newsletter. Four classifieds run in each issue, alongside the main sponsor slots but at a fraction of the price: a simple way for smaller tools, courses, events, and job posts to reach 130K+ data professionals."
+  description: "A short text ad in the classifieds block at the end of our weekly newsletter. Four classifieds run in each issue, alongside the main sponsor slots but at a fraction of the price: a simple way for smaller tools, courses, events, and job posts to reach 155K+ data professionals."
   features:
     - "Up to ~200 characters of plain text plus one link, no image or headline"
     - Runs in the Classifieds block at the end of the issue
@@ -226,7 +226,7 @@ why_sponsor_courses:
 
 speaking:
   subtitle: "Bring Alexey to speak at your webinar, meetup, or conference"
-  note: "Book Alexey for your event (€2,000) and add the Newsletter Primary Slot (€1,500) to promote the talk to 130K+ subscribers for €3,000 total instead of €3,500 (€500 off)."
+  note: "Book Alexey for your event (€2,000) and add the Newsletter Primary Slot (€1,500) to promote the talk to 155K+ subscribers for €3,000 total instead of €3,500 (€500 off)."
   packages:
     - title: Talk at Your Event
       price: "€2,000"
@@ -244,7 +244,7 @@ speaking:
       features:
         - Guest talk by Alexey at your webinar, meetup, or conference (€2,000)
         - Primary Slot at the very top of our weekly newsletter (€1,500)
-        - Featured to 130K+ data engineers, ML engineers, and AI practitioners
+        - Featured to 155K+ data engineers, ML engineers, and AI practitioners
         - Post-send analytics report (opens, clicks, CTR)
       metrics:
         - { value: "700-1,500", label: expected clicks }
