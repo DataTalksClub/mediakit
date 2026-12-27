@@ -145,6 +145,19 @@ courses:
     example_url: https://github.com/DataTalksClub/data-engineering-zoomcamp/tree/main/cohorts/2024/02-workflow-orchestration
     example_label: See the module
 
+repo_tutorial:
+  title: Repo Tutorial (Add-on)
+  price: "€7,500"
+  extra_price: "€4,500 for 3 months when added to a module or workshop sponsorship"
+  description: "A sponsored tutorial inside one of our Zoomcamp GitHub repositories (Data Engineering Zoomcamp or LLM Zoomcamp), built together with your engineering team so students run your product in the first ten minutes. Clearly labelled as sponsored, with a three-month placement."
+  features:
+    - Tutorial built together with your engineering team
+    - Students run your product in the first ten minutes
+    - Placed in the Data Engineering Zoomcamp or LLM Zoomcamp repository
+    - Clearly labelled as sponsored
+    - Three-month placement
+    - Reporting by UTM and referral keys where your product supports them
+
 podcast:
   title: Podcast Episode
   price: "€1,500"
