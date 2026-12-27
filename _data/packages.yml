@@ -270,6 +270,20 @@ social:
       profile_url: "https://x.com/Al_Grigor"
       post_url: "https://x.com/Al_Grigor/status/2017160202525569536"
 
+slack_ama:
+  title: Slack AMA (Add-on)
+  price: "€750"
+  extra_price: "Add-on to a main package of €1,500 or more"
+  description: "A sponsored Ask Me Anything session in the DataTalks.Club Slack (100K+ members). Your practitioner answers questions from community members in a live, moderated thread. No sales pitch: the questions come from members, collected in advance, and members vote afterwards on whether the session was useful."
+  features:
+    - Live 60-minute AMA in the DataTalks.Club Slack with your practitioner
+    - Questions collected from members in advance and shared with your practitioner before the session
+    - Practitioner vetted against the collected questions before the date is set
+    - "Strictly no pitch: answers only, no product or pricing links unless a member asks"
+    - Member usefulness poll after the session, published in the thread
+    - Report with the poll result, participation stats and qualified inquiries from members who asked to be connected
+    - Maximum two sponsored AMAs per month
+
 other_ideas:
   - Swag giveaways
   - Hackathons & competitions

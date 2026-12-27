@@ -406,6 +406,27 @@
       </div>
     </div>
 
+    <!-- Slack AMA -->
+    <div class="mb-16 scroll-mt-24" id="slack-ama">
+      {% include section-header.html icon="message-circle" title="Slack AMA" subtitle="An add-on: your practitioner answers member questions in our Slack" %}
+      {% assign ama = p.slack_ama %}
+      <div class="premium-card p-6">
+        <div class="flex items-start justify-between gap-3 mb-4">
+          <h4 class="font-semibold text-foreground text-lg">{{ ama.title }}</h4>
+          <div class="text-right flex-shrink-0">
+            <div class="price-badge">{{ ama.price }}</div>
+            <div class="text-xs text-muted-foreground mt-2">{{ ama.extra_price }}</div>
+          </div>
+        </div>
+        <p class="text-sm text-muted-foreground leading-relaxed mb-5">{{ ama.description }}</p>
+        <div class="space-y-1">
+          {% for feature in ama.features %}
+          <div class="feature-item">{{ feature }}</div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
     <!-- Other Ideas -->
     <div class="premium-card p-8">
       <div class="flex flex-col gap-6">
